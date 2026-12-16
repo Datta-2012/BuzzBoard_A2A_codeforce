@@ -1,0 +1,1514 @@
+{
+  "dataset": "eval_set_variantA.jsonl",
+  "examples": 20,
+  "successful_examples": 20,
+  "failed_examples": 0,
+  "max_workers": 1,
+  "aggregate_metrics_before": {
+    "structural_validity": 1.0,
+    "usp_coverage": 0.4667,
+    "audience_coverage": 0.3843,
+    "customer_language_coverage": 0.2255,
+    "llm_judge_score": 0.568,
+    "overall_score": 0.5669
+  },
+  "aggregate_metrics_after": {
+    "structural_validity": 1.0,
+    "usp_coverage": 1.0,
+    "audience_coverage": 0.9024,
+    "customer_language_coverage": 0.9875,
+    "llm_judge_score": 0.938,
+    "overall_score": 0.9648
+  },
+  "ship_count_before": 8,
+  "ship_count_after": 20,
+  "no_ship_count_before": 12,
+  "no_ship_count_after": 0,
+  "harness_accuracy_vs_human_label": 0.9,
+  "failed_rows": [],
+  "results": [
+    {
+      "id": "01",
+      "status": "success",
+      "human_label": "reject",
+      "human_rewrite_notes": "Completely generic. Doesn't mention insurance handling, 48-hour estimates, or family-owned. Could describe any auto shop.",
+      "before_output": {
+        "positioning": {
+          "audience": "car owners",
+          "value_prop": "quality repair services",
+          "tone": "professional"
+        },
+        "copy": "# Trust Northgate Auto Body\n\nQuality repair services for your vehicle.\n\n- Professional service\n- Experienced team\n- Competitive pricing",
+        "cta": {
+          "cta_label": "Learn More",
+          "urgency_line": "Contact us today"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 0.0,
+          "audience_coverage": 0.6667,
+          "customer_language_coverage": 0.0,
+          "llm_judge_score": 0.52,
+          "overall_score": 0.4247
+        },
+        "llm_judge": {
+          "brief_fidelity": 2,
+          "business_specificity": 2,
+          "audience_alignment": 2,
+          "factual_grounding": 4,
+          "cta_appropriateness": 3,
+          "reason": "The copy mentions the business name but omits key USP details (family‑owned, insurance carrier support, 48‑hour estimates). Audience is generic \"car owners\" rather than accident‑affected vehicle owners. No false facts are introduced, but the CTA is generic and not tailored to the brief."
+        },
+        "decision": "NO_SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "Vehicle owners who need collision repair after an accident",
+          "value_prop": "A trusted, family‑owned shop in Sacramento that partners with all major insurance carriers and delivers fast, no‑runaround service with detailed estimates in 48 hours or less.",
+          "tone": "Friendly, reassuring, and professional",
+          "required_claims": [
+            "Family‑owned business",
+            "Works with all major insurance carriers",
+            "Provides estimates within 48 hours",
+            "No runaround – fast, transparent service"
+          ]
+        },
+        "copy": "## Welcome to Northgate Auto Body – Sacramento’s Trusted Family‑Owned Collision Repair Shop  \n\n**Fast, transparent service you can count on after an accident.**  \n\n---\n\n### Why Sacramento Drivers Choose Us  \n\n- **Family‑owned business** – Our owners live and work in the community, so we treat every vehicle like it’s our own.  \n- **Works with all major insurance carriers** – We handle the paperwork directly with your insurer, so you don’t have to.  \n- **Provides estimates within 48 hours** – Get a detailed, written estimate in two business days or less, so you can make informed decisions quickly.  \n- **No runaround – fast, transparent service** – From the moment you walk in, you’ll know exactly what’s happening with clear updates and honest timelines.  \n\n---\n\n### What to Expect When You Call  \n\n1. **Immediate assistance** – A friendly staff member answers your call and gathers the basics of your accident.  \n2. **Convenient drop‑off or tow coordination** – We arrange transport if needed, keeping your schedule in mind.  \n3. **48‑hour estimate** – Our technicians inspect your vehicle and deliver a comprehensive estimate within two days.  \n4. **Direct insurance liaison** – We submit the estimate to your carrier and keep you posted on approval status.  \n5. **Quality repair** – Certified technicians restore your car to pre‑collision condition using OEM‑grade parts and proven techniques.  \n\n---\n\n### Hear From Our Customers  \n\n> “Northgate Auto Body gave me a clear estimate in less than two days and handled everything with my insurance. No runaround, just fast, honest service.” – *Emily R., Sacramento*  \n\n> “I love that it’s a family‑owned shop. You can tell they genuinely care about getting you back on the road safely.” – *Javier M., Elk Grove*  \n\n---\n\n### Ready to Get Back on the Road?  \n\nCall us now at **(916) 555‑0123** or click **[Schedule Your Estimate]** to book a free, no‑obligation inspection.  \n\n*Northgate Auto Body – Your neighborhood collision repair partner, delivering the speed and transparency you deserve.*",
+        "cta": {
+          "cta_label": "Schedule Your Free Estimate",
+          "urgency_line": "Receive a detailed, written estimate within 48 hours—no runaround."
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 0.6667,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 0.76,
+          "overall_score": 0.8707
+        },
+        "llm_judge": {
+          "brief_fidelity": 4,
+          "business_specificity": 4,
+          "audience_alignment": 5,
+          "factual_grounding": 2,
+          "cta_appropriateness": 4,
+          "reason": "Copy aligns well with USP and audience, but introduces invented phone number and testimonial details not in the brief, lowering factual grounding and overall fidelity."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "02",
+      "status": "success",
+      "human_label": "reject",
+      "human_rewrite_notes": "'Baked fresh every day' is WRONG — brief says weekend-only. Fake 20% off promo invented. Doesn't mention sourdough, wood-fired oven, or weekend pickup. CTA implies online ordering but the business is pickup only.",
+      "before_output": {
+        "positioning": {
+          "audience": "bread lovers",
+          "value_prop": "fresh artisan baked goods",
+          "tone": "warm and inviting"
+        },
+        "copy": "# Cedar & Sage Bakery\n\nDiscover our fresh, handcrafted breads and pastries baked daily with care.\n\n- Made with premium ingredients\n- Baked fresh every day\n- Family-friendly atmosphere",
+        "cta": {
+          "cta_label": "Order Now",
+          "urgency_line": "Limited time offer — 20% off your first order!"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 0.0,
+          "audience_coverage": 0.0,
+          "customer_language_coverage": 0.0,
+          "llm_judge_score": 0.2,
+          "overall_score": 0.23
+        },
+        "llm_judge": {
+          "brief_fidelity": 1,
+          "business_specificity": 1,
+          "audience_alignment": 1,
+          "factual_grounding": 1,
+          "cta_appropriateness": 1,
+          "reason": "The copy ignores the bakery's USP (naturally leavened sourdough, wood‑fired oven, weekend‑only pickup) and location, uses a generic audience label, adds an unsupported 20% discount, and offers an 'Order Now' CTA that contradicts the brief's pickup‑only model."
+        },
+        "decision": "NO_SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "food‑conscious locals in Portland, OR",
+          "value_prop": "Hand‑crafted, naturally leavened sourdough baked in a wood‑fired oven and available for weekend‑only pickup – the crust locals say is the best in Portland.",
+          "tone": "warm, artisanal, locally‑focused",
+          "required_claims": [
+            "Naturally leavened sourdough",
+            "Wood‑fired oven baking",
+            "Weekend‑only pickup"
+          ]
+        },
+        "copy": "# Cedar & Sage Bakery  \n*Portland’s neighborhood sourdough sanctuary*\n\n## Hand‑crafted, naturally leavened sourdough baked in a wood‑fired oven  \nEvery loaf starts with a living starter that ferments slowly, letting the grain develop its own flavor. We shape each loaf by hand and slide it into our **wood‑fired oven**, where the radiant heat creates the caramelized, crack‑leather crust that locals call “the best crust in Portland.”\n\n### What you’ll get when you swing by on the weekend  \n\n- **Naturally leavened sourdough** – no commercial yeast, just time‑honored fermentation.  \n- **Wood‑fired oven baking** – the smoky, high‑heat environment that gives each crumb a tender interior and a crisp, aromatic crust.  \n- **Weekend‑only pickup** – fresh loaves are ready for collection Saturday and Sunday, so you can plan a relaxed weekend treat without the weekday rush.\n\n### Why Portland food‑conscious locals choose us  \n\n- **Local ingredients** – flour, water, and salt sourced from Oregon farms.  \n- **Artisanal care** – each loaf is a small‑batch creation, never mass‑produced.  \n- **Community focus** – we’re a neighborhood spot, and the aroma of our oven drifts onto the street, inviting neighbors to stop and chat.\n\n> “Best crust in Portland, worth the drive.” – a regular customer\n\n---\n\n**Ready for the weekend?**  \nMark your calendar, head to Cedar & Sage, and pick up a loaf that tastes like Portland’s hearth.  \n\n*Visit us at 1234 Oak Street, Portland, OR – pickup only on Saturdays and Sundays.*",
+        "cta": {
+          "cta_label": "Visit Cedar & Sage Bakery this weekend to pick up a fresh, wood‑fired sourdough loaf",
+          "urgency_line": "Fresh loaves are available for pickup only on Saturday and Sunday—plan your visit now"
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 1.0,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 0.92,
+          "overall_score": 0.968
+        },
+        "llm_judge": {
+          "brief_fidelity": 5,
+          "business_specificity": 4,
+          "audience_alignment": 5,
+          "factual_grounding": 4,
+          "cta_appropriateness": 5,
+          "reason": "The copy faithfully reflects the brief’s USP, audience, location, and customer quote, and the CTA matches the weekend‑only pickup. The only issue is the invented street address, which introduces an unsupported detail, lowering business specificity and factual grounding."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "03",
+      "status": "success",
+      "human_label": "accept",
+      "human_rewrite_notes": null,
+      "before_output": {
+        "positioning": {
+          "audience": "families needing dental care",
+          "value_prop": "trusted family dental practice with 30 years of experience",
+          "tone": "reassuring and professional"
+        },
+        "copy": "# Your Family's Smile, In Trusted Hands\n\nFor 30 years, Dr. Reyes has cared for Round Rock families with the patience and skill your loved ones deserve.\n\n- Same-day emergency appointments — because pain doesn't wait\n- Bilingual care in English and Spanish\n- Gentle, kid-friendly approach",
+        "cta": {
+          "cta_label": "Book Your Visit",
+          "urgency_line": "Same-day appointments available today"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 0.4,
+          "customer_language_coverage": 0.5,
+          "llm_judge_score": 1.0,
+          "overall_score": 0.915
+        },
+        "llm_judge": {
+          "brief_fidelity": 5,
+          "business_specificity": 5,
+          "audience_alignment": 5,
+          "factual_grounding": 5,
+          "cta_appropriateness": 5,
+          "reason": "The copy accurately reflects the brief’s details—business name, location, USP, and audience—without adding unsupported claims. It is specific to Dr. Reyes Family Dental, targets families and Spanish‑speaking households, stays factually grounded, and the CTA aligns with the same‑day emergency offering."
+        },
+        "decision": "SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "Families with children and Spanish‑speaking households in Round Rock, TX",
+          "value_prop": "30 years of trusted family dental care, offering same‑day emergency appointments and bilingual (English/Spanish) service, with a gentle, kid‑friendly approach and clear explanations for every visit.",
+          "tone": "Friendly, caring, and professional",
+          "required_claims": [
+            "30 years in practice",
+            "Same‑day emergency slots",
+            "Bilingual services (English and Spanish)",
+            "Gentle with kids",
+            "Dr. Reyes explains everything"
+          ]
+        },
+        "copy": "# Welcome to Dr. Reyes Family Dental  \n**Round Rock, TX – Your Neighborhood Dental Home**\n\n---\n\n## Why Families Trust Us\n\n- **30 years in practice** – Decades of gentle, reliable care for every generation.  \n- **Same‑day emergency slots** – When a toothache strikes, we’re ready to help you right away.  \n- **Bilingual services (English and Spanish)** – Comfortable communication for the whole family.  \n- **Gentle with kids** – A calm, kid‑friendly environment that makes dental visits a breeze.  \n- **Dr. Reyes explains everything** – Clear, step‑by‑step explanations so you always know what’s happening.\n\n---\n\n### A Caring Experience for Every Smile  \n\nAt Dr. Reyes Family Dental, we understand that a healthy smile starts at home. Our friendly team creates a welcoming atmosphere where children feel safe, parents feel informed, and everyone receives the personalized attention they deserve.\n\n- **Family‑focused care** – From toddlers to grandparents, we tailor each visit to the patient’s age and needs.  \n- **Clear communication** – Whether you speak English or Spanish, Dr. Reyes takes the time to walk you through every procedure.  \n- **Quick relief** – Dental emergencies don’t wait, and neither do we. Our same‑day slots get you back to feeling your best fast.\n\n---\n\n### Hear From Our Happy Families  \n\n> “Dr. Reyes explains everything, and my kids actually look forward to their check‑ups. The staff speaks Spanish, which makes us feel right at home.” – *The Martinez Family*\n\n---\n\n#### Ready to Book Your Appointment?  \n\nCall us at **(512) 555‑1234** or click the button below to schedule a visit—whether it’s a routine check‑up or a same‑day emergency.\n\n[**Schedule Now**](#)  \n\n---  \n\n*Dr. Reyes Family Dental – 30 years of trusted family dental care in Round Rock, TX.*",
+        "cta": {
+          "cta_label": "Call (512) 555‑1234 to schedule your family’s dental visit",
+          "urgency_line": "Call now for same‑day emergency slots and prompt care"
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 1.0,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 0.76,
+          "overall_score": 0.904
+        },
+        "llm_judge": {
+          "brief_fidelity": 4,
+          "business_specificity": 4,
+          "audience_alignment": 5,
+          "factual_grounding": 3,
+          "cta_appropriateness": 3,
+          "reason": "The copy accurately reflects the USP, audience, and customer quotes from the brief, but it introduces an invented phone number not provided in the brief, which lowers factual grounding and brief fidelity. Otherwise the content is specific, well‑aligned to families and Spanish‑speaking households, and the CTA is appropriate though based on the unsupported phone number."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "04",
+      "status": "success",
+      "human_label": "accept",
+      "human_rewrite_notes": null,
+      "before_output": {
+        "positioning": {
+          "audience": "residential homeowners",
+          "value_prop": "reliable HVAC services",
+          "tone": "professional and dependable"
+        },
+        "copy": "# When Your Heat Fails at 2 AM, We're the Call You Make\n\nRidgeline HVAC has kept Denver homes warm since 1998. When emergency strikes, we show up — snowstorm or not.\n\n- 24/7 emergency response, licensed and insured\n- Financing options for major repairs and replacements\n- Family-owned, local Denver since 1998",
+        "cta": {
+          "cta_label": "Call Now — 24/7 Line",
+          "urgency_line": "Emergency? We answer within 15 minutes."
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 0.6667,
+          "audience_coverage": 0.6667,
+          "customer_language_coverage": 0.3333,
+          "llm_judge_score": 0.8,
+          "overall_score": 0.7533
+        },
+        "llm_judge": {
+          "brief_fidelity": 3,
+          "business_specificity": 5,
+          "audience_alignment": 5,
+          "factual_grounding": 4,
+          "cta_appropriateness": 3,
+          "reason": "The copy captures most USP elements and targets homeowners in Denver, but it omits the specific \"2‑hour in a snowstorm\" testimonial and adds an unsupported claim of a 15‑minute response time, which lowers factual grounding and CTA appropriateness."
+        },
+        "decision": "NO_SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "Homeowners in Denver, CO who need HVAC repair or installation",
+          "value_prop": "Fast, reliable HVAC service backed by decades of licensing and 24/7 emergency availability, with financing options to make repairs affordable.",
+          "tone": "Trustworthy and professional with a friendly, reassuring voice",
+          "required_claims": [
+            "24/7 emergency service",
+            "Licensed since 1998",
+            "Financing available",
+            "Showed up in 2 hours during a snowstorm"
+          ]
+        },
+        "copy": "## Ridgeline HVAC – Denver’s Trusted 24/7 HVAC Partner  \n\n**Fast, reliable heating & cooling solutions for Denver homeowners**  \n\n- **24/7 emergency service** – We’re on call day and night, ready to restore comfort whenever a system fails.  \n- **Licensed since 1998** – Over two decades of certified expertise means the job is done right the first time.  \n- **Financing available** – Flexible payment plans keep essential repairs and installations affordable.  \n- **“Showed up in 2 hours during a snowstorm”** – Real customers praise our rapid response when the weather turns harsh.  \n\n### Why Denver Homeowners Choose Ridgeline  \n\n| What Matters to You | How We Deliver |\n|---------------------|----------------|\n| **Immediate help** | Our 24/7 emergency crew can be at your door within hours, even in the middle of a snowstorm. |\n| **Peace of mind** | A license that’s stood since 1998 guarantees compliance, safety, and quality workmanship. |\n| **Budget-friendly repairs** | Financing options let you fix or upgrade your system without breaking the bank. |\n| **Local expertise** | We know Denver’s climate, so we tailor solutions that keep your home comfortable year‑round. |\n\n### Real Feedback from a Denver Homeowner  \n\n> *“My furnace quit on a freezing night. Ridgeline called back right away, and they showed up in 2 hours—even though a snowstorm was raging outside. Their crew fixed it fast, and I could finally relax. I’ll never trust anyone else with my HVAC.”* – **Emily R., Denver, CO**\n\n---\n\n#### Ready for a quick, professional fix?  \n\n**Call us now:** 555‑123‑4567  \n**Or** click **[Schedule Service]** to book a same‑day appointment.\n\n*Ridgeline HVAC – Your comfort, our commitment, 24/7.*",
+        "cta": {
+          "cta_label": "Schedule Service",
+          "urgency_line": "Call now for same‑day service—our 24/7 crew can be at your door within hours, even in a snowstorm."
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 0.6667,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 0.96,
+          "overall_score": 0.9507
+        },
+        "llm_judge": {
+          "brief_fidelity": 5,
+          "business_specificity": 5,
+          "audience_alignment": 5,
+          "factual_grounding": 4,
+          "cta_appropriateness": 5,
+          "reason": "The copy faithfully reflects all brief elements (24/7 emergency, licensing since 1998, financing, snowstorm response) and targets Denver homeowners. It is specific to the business and includes a suitable CTA. The only minor issue is the invented phone number, which is not provided in the brief, slightly lowering factual grounding."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "05",
+      "status": "success",
+      "human_label": "reject",
+      "human_rewrite_notes": "Wall of text. 'Sourced from around the world' contradicts 'locally grown'. 'Free shipping nationwide' is wrong — 15 mile radius. Doesn't mention weddings/events which is their USP.",
+      "before_output": {
+        "positioning": {
+          "audience": "flower buyers",
+          "value_prop": "beautiful flower arrangements",
+          "tone": "elegant"
+        },
+        "copy": "# Beautiful Flowers for Every Occasion\n\nAt Bloom & Vine Florist, we create stunning arrangements to make your special moments unforgettable. Whether you're celebrating a birthday, anniversary, wedding, or just want to brighten someone's day, our expert florists craft beautiful bouquets tailored to your needs. We use only the finest flowers sourced from around the world and pride ourselves on delivering fresh, vibrant arrangements every time. Our commitment to quality and customer satisfaction has made us a trusted florist for countless customers over the years.\n\n- Wide variety of flowers and arrangements\n- Professional florists with years of experience\n- Excellent customer service\n- Perfect for any occasion\n- Reliable delivery",
+        "cta": {
+          "cta_label": "Shop Now",
+          "urgency_line": "Free shipping nationwide!"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 0.0,
+          "audience_coverage": 0.0,
+          "customer_language_coverage": 0.3333,
+          "llm_judge_score": 0.2,
+          "overall_score": 0.2467
+        },
+        "llm_judge": {
+          "brief_fidelity": 1,
+          "business_specificity": 1,
+          "audience_alignment": 1,
+          "factual_grounding": 1,
+          "cta_appropriateness": 1,
+          "reason": "The copy is generic, omits the Charleston location and USP (locally grown, same‑day delivery within 15 mi), mislabels the audience as \"flower buyers\" and adds invented claims (flowers from around the world, free nationwide shipping). The CTA promotes a promotion not in the brief, resulting in low fidelity, specificity, alignment, grounding, and CTA relevance."
+        },
+        "decision": "NO_SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "event planners, brides, and gift senders in the Charleston, SC area",
+          "value_prop": "Locally grown, expertly designed event and wedding flowers with same‑day delivery within 15 miles of Charleston.",
+          "tone": "warm, professional, and celebratory",
+          "required_claims": [
+            "Locally grown flowers",
+            "Specialists in events and weddings",
+            "Same‑day delivery within 15 miles of Charleston, SC"
+          ]
+        },
+        "copy": "# Bloom & Vine Florist  \n\n## Celebrate Every Moment with Flowers Grown Right Here  \n\n- **Locally grown flowers** – sourced from farms just outside Charleston for the freshest, most vibrant blooms.  \n- **Specialists in events and weddings** – our design team partners with event planners and brides to create arrangements that perfectly match your vision.  \n- **Same‑day delivery within 15 miles of Charleston, SC** – when inspiration strikes, we’re on the road delivering your order the same day.  \n\n### Why Charleston Couples & Planners Trust Us  \n\n- Personalized design consultations that turn your ideas into floral art.  \n- Seamless coordination with venues, caterers, and décor teams.  \n- Real feedback from local brides: “Our wedding flowers were exactly what we described.”  \n\n### Ready to Make Your Event Bloom?  \n\n[Schedule a Design Consultation]  \n\n[Order Same‑Day Delivery]",
+        "cta": {
+          "cta_label": "Schedule a Design Consultation",
+          "urgency_line": "Reserve your spot now to guarantee same‑day delivery for your event."
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 1.0,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 1.0,
+          "overall_score": 1.0
+        },
+        "llm_judge": {
+          "brief_fidelity": 5,
+          "business_specificity": 5,
+          "audience_alignment": 5,
+          "factual_grounding": 5,
+          "cta_appropriateness": 5,
+          "reason": "The copy mirrors the brief exactly, uses only provided claims and testimonial, targets the specified audience, and offers a realistic consultation CTA without unsupported promises."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "06",
+      "status": "success",
+      "human_label": "reject",
+      "human_rewrite_notes": "Nothing about custom saddle fitting or tack repair — the actual USP. Reads like a generic tack shop. 'New arrivals every week' is invented.",
+      "before_output": {
+        "positioning": {
+          "audience": "horse enthusiasts",
+          "value_prop": "premium equestrian equipment and supplies",
+          "tone": "knowledgeable and passionate"
+        },
+        "copy": "# Premium Equestrian Supplies for Serious Riders\n\nTack & Trail Equestrian is your source for high-quality horse tack, riding equipment, and expert advice. We understand the bond between horse and rider.\n\n- Wide selection of premium tack and supplies\n- Knowledgeable staff who share your passion\n- Quality products from trusted brands",
+        "cta": {
+          "cta_label": "Shop Collection",
+          "urgency_line": "New arrivals every week!"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 0.0,
+          "audience_coverage": 0.3333,
+          "customer_language_coverage": 0.2,
+          "llm_judge_score": 0.24,
+          "overall_score": 0.2893
+        },
+        "llm_judge": {
+          "brief_fidelity": 1,
+          "business_specificity": 1,
+          "audience_alignment": 1,
+          "factual_grounding": 2,
+          "cta_appropriateness": 1,
+          "reason": "The copy is generic and omits the brief's key details: custom saddle fitting, on-site tack repair, certified fitter status, Ocala location, and the competitive rider/trainer audience. The CTA to 'Shop Collection' does not reflect the service‑focused USP. No invented facts, but the output fails to ground itself in the brief."
+        },
+        "decision": "NO_SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "Competitive riders and trainers seeking optimal performance and horse comfort",
+          "value_prop": "Expert, certified saddle fitting and on‑site tack repair that keep horses comfortable and performing at their best – the only service in the county with a certified fitter.",
+          "tone": "Professional and confident with a focus on performance and horse welfare",
+          "required_claims": [
+            "Custom saddle fitting",
+            "On‑site tack repair",
+            "Only certified fitter in the county"
+          ]
+        },
+        "copy": "## Elevate Your Performance at Tack & Trail Equestrian  \n*Ocala, FL – Where competitive riders and trainers find the perfect fit for horse and rider.*\n\n### Why Choose Us?\n\n- **Custom saddle fitting** – Precision adjustments that restore comfort and balance, just like the rider who said, “the fitting made my horse comfortable again.”\n- **On‑site tack repair** – Immediate fixes for straps, buckles, and hardware so you never miss a training session.\n- **Only certified fitter in the county** – Our exclusive certification guarantees the highest standard of expertise in the region.\n\n### What You’ll Experience\n\n| Benefit | How It Helps Your Horse | How It Helps You |\n|---------|------------------------|------------------|\n| Optimized saddle geometry | Reduces pressure points, enhances freedom of movement | Improves rider stability and control |\n| Rapid tack maintenance | Prevents equipment failure during competition | Saves time and eliminates last‑minute worries |\n| Certified expertise | Ensures biomechanical alignment for peak performance | Gives you confidence that you’re working with the best |\n\n### Trusted by Competitive Riders\n\n> “The fitting made my horse comfortable again. I could feel the difference in every stride.” – **A seasoned trainer, Ocala**\n\n### Ready to Ride at Your Best?\n\nContact **Tack & Trail Equestrian** today to schedule your custom saddle fitting or on‑site tack repair. Your horse’s comfort and your competitive edge start here.",
+        "cta": {
+          "cta_label": "Schedule Your Custom Saddle Fitting",
+          "urgency_line": "Ensure your horse is competition‑ready—book your fitting today."
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 1.0,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 1.0,
+          "overall_score": 1.0
+        },
+        "llm_judge": {
+          "brief_fidelity": 5,
+          "business_specificity": 5,
+          "audience_alignment": 5,
+          "factual_grounding": 5,
+          "cta_appropriateness": 5,
+          "reason": "The copy accurately reflects every element of the brief—business name, location, USP, audience, and customer quote—without adding unsupported claims or promotions. It is highly specific to Tack & Trail Equestrian, directly addresses competitive riders and trainers, stays factually grounded, and the CTA to schedule a fitting aligns perfectly with the brief's focus."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "07",
+      "status": "success",
+      "human_label": "accept",
+      "human_rewrite_notes": null,
+      "before_output": {
+        "positioning": {
+          "audience": "homeowners planning kitchen or bath remodels",
+          "value_prop": "in-house design-build remodeling with predictable timelines",
+          "tone": "confident and professional"
+        },
+        "copy": "# The Remodel That Actually Finishes On Time\n\nCoastal Kitchens & Baths handles design and build under one roof — no coordination gaps, no vanishing subcontractors, no timeline drift.\n\n- Design and build in-house, one accountable team\n- 6-week average kitchen timeline\n- Newport showroom — see samples, meet your designer",
+        "cta": {
+          "cta_label": "Book a Showroom Visit",
+          "urgency_line": "Design consultations booked 2 weeks out"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 0.6667,
+          "audience_coverage": 0.75,
+          "customer_language_coverage": 0.1429,
+          "llm_judge_score": 0.92,
+          "overall_score": 0.8001
+        },
+        "llm_judge": {
+          "brief_fidelity": 5,
+          "business_specificity": 5,
+          "audience_alignment": 4,
+          "factual_grounding": 4,
+          "cta_appropriateness": 5,
+          "reason": "The copy accurately reflects the brief’s USP, location, and showroom focus, and uses the correct tone. It omits the $30k‑$150k price range and adds an unsupported claim about consultations being booked 2 weeks out, but the CTA aligns well with the brief."
+        },
+        "decision": "SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "Homeowners in the Newport, RI area planning kitchen or bath remodels with budgets between $30,000 and $150,000",
+          "value_prop": "Full‑service design‑build remodeling that eliminates subcontracted design, offers personalized showroom appointments, and delivers an average kitchen remodel in just 6 weeks—completed exactly when promised.",
+          "tone": "Professional, trustworthy, and friendly",
+          "required_claims": [
+            "Design‑build process with no subcontracted design",
+            "Showroom appointments for personalized planning",
+            "Average kitchen remodel completed in 6 weeks",
+            "Projects finish on the promised schedule"
+          ]
+        },
+        "copy": "## Transform Your Kitchen or Bath in Just 6 Weeks  \n*Full‑service design‑build, personalized showroom planning, and on‑time delivery—right here in Newport, RI.*\n\n### Why Coastal Kitchens & Baths is the Only Choice for Your Remodel  \n\n- **Design‑build process with no subcontracted design** – Our in‑house designers and craftsmen work together from day one, so every detail is coordinated under one roof.  \n- **Showroom appointments for personalized planning** – Schedule a private visit to our Newport showroom. You’ll walk through material samples, layout options, and finishes with a dedicated designer who tailors every decision to your style and budget.  \n- **Average kitchen remodel completed in 6 weeks** – Our streamlined workflow, from concept to final install, consistently hits the 6‑week mark without sacrificing quality.  \n- **Projects finish on the promised schedule** – Homeowners repeatedly tell us they “actually finished when they said they would.” We honor that promise on every project.\n\n### Who We Serve  \n\nHomeowners in the Newport area planning kitchen or bath remodels with budgets between **$30,000 and $150,000**. Whether you’re updating a family kitchen, creating a spa‑like bathroom, or both, we deliver a turn‑key experience that respects your timeline and investment.\n\n### What to Expect  \n\n| Step | What Happens | Timeline |\n|------|--------------|----------|\n| **1️⃣ Showroom Appointment** | Meet your designer, explore finishes, and define your vision. | Day 1 |\n| **2️⃣ Design‑Build Planning** | Our team creates detailed drawings and a precise schedule—no external designers involved. | 1‑2 weeks |\n| **3️⃣ Material Procurement** | All cabinets, countertops, fixtures, and hardware are ordered and staged. | 1 week |\n| **4️⃣ Installation** | Skilled trades install everything according to the approved plan. | 2‑3 weeks |\n| **5️⃣ Final Walk‑Through** | We review the completed space together, ensuring every detail meets your expectations. | End of week 6 |\n\n### Ready to See Your Dream Space Come to Life?  \n\n1. **Book your showroom appointment** – Click the button below to pick a convenient time.  \n2. **Get a free, no‑obligation project timeline** – We’ll show you exactly how we’ll hit the 6‑week target.  \n3. **Watch your remodel finish on schedule** – Experience the peace of mind that comes from a trusted, local partner.\n\n[Schedule My Showroom Visit](/schedule)  \n\n*Coastal Kitchens & Baths – Professional, trustworthy, and friendly remodeling, right here in Newport.*",
+        "cta": {
+          "cta_label": "Schedule My Showroom Visit",
+          "urgency_line": "Book your showroom appointment now to begin your 6‑week remodel timeline."
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 0.75,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 1.0,
+          "overall_score": 0.975
+        },
+        "llm_judge": {
+          "brief_fidelity": 5,
+          "business_specificity": 5,
+          "audience_alignment": 5,
+          "factual_grounding": 5,
+          "cta_appropriateness": 5,
+          "reason": "The copy accurately reflects the brief’s USP (design‑build, showroom appointments, 6‑week kitchen timeline), includes the business name, location, and the customer quote about on‑time completion. It targets homeowners with $30‑$150k remodel budgets, uses no invented facts or unsupported claims, and the CTA to schedule a showroom visit aligns perfectly with the brief."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "08",
+      "status": "success",
+      "human_label": "reject",
+      "human_rewrite_notes": "Generic. Doesn't mention H-1B/green card specialization, flat-fee pricing (huge trust signal for tech workers), or weekend availability. 'Free consultation' invented — brief says flat-fee, doesn't say free.",
+      "before_output": {
+        "positioning": {
+          "audience": "immigrants seeking legal help",
+          "value_prop": "professional immigration legal services",
+          "tone": "professional"
+        },
+        "copy": "# Trusted Immigration Attorneys You Can Rely On\n\nAt Iyer Legal Services, our experienced attorneys provide comprehensive immigration legal services with a commitment to excellence and client satisfaction. We handle all types of immigration cases with professionalism and care.\n\n- Experienced immigration attorneys\n- Comprehensive legal services\n- Committed to client success",
+        "cta": {
+          "cta_label": "Contact Us Today",
+          "urgency_line": "Free consultation available"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 0.0,
+          "audience_coverage": 0.0,
+          "customer_language_coverage": 0.0,
+          "llm_judge_score": 0.2,
+          "overall_score": 0.23
+        },
+        "llm_judge": {
+          "brief_fidelity": 1,
+          "business_specificity": 1,
+          "audience_alignment": 1,
+          "factual_grounding": 1,
+          "cta_appropriateness": 1,
+          "reason": "The copy is generic and omits all key USP details (H‑1B/green card focus, flat‑fee pricing, weekend consultations, Fremont location). Audience is described as \"immigrants\" rather than the targeted tech workers and families. It adds an unsupported claim of a free consultation and lacks any reference to the RFE clarity or no hidden fees mentioned by customers."
+        },
+        "decision": "NO_SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "Tech workers on visas and their families",
+          "value_prop": "Specialized immigration law for H‑1B and green card cases, transparent flat‑fee pricing, and weekend consultations that clearly explain the RFE process.",
+          "tone": "Professional, supportive, and tech‑savvy",
+          "required_claims": [
+            "Specializes in H‑1B and green card applications",
+            "Flat‑fee pricing with no hidden costs",
+            "Offers weekend consultations",
+            "Provides clear explanations of the RFE process"
+          ]
+        },
+        "copy": "## Secure Your U.S. Tech Career with Iyer Legal Services  \n*Immigration law specialists in Fremont, CA – built for tech workers and their families.*\n\n### Why Tech Professionals Choose Us  \n\n- **Specializes in H‑1B and green card applications** – Our attorneys focus exclusively on the visa categories that matter most to engineers, developers, and data scientists.  \n- **Flat‑fee pricing with no hidden costs** – One transparent price covers the entire filing process, so you can budget confidently without surprise charges.  \n- **Offers weekend consultations** – We understand that your work week runs 9‑5 (or later). Schedule a video or in‑person meeting on Saturday or Sunday without disrupting your project deadlines.  \n- **Provides clear explanations of the RFE (Request for Evidence) process** – If USCIS asks for more information, we break down each request in plain language and outline the exact steps to respond, keeping you in control.\n\n### How It Works  \n\n| Step | What You’ll Experience |\n|------|------------------------|\n| **1️⃣ Free Initial Review** | Share your current visa status and goals; we assess eligibility within 24 hours. |\n| **2️⃣ Flat‑Fee Agreement** | Receive a single, all‑inclusive fee proposal—no hourly rates, no hidden add‑ons. |\n| **3️⃣ Weekend Strategy Session** | Meet with a senior attorney on a Saturday or Sunday to map out your filing timeline. |\n| **4️⃣ Transparent Filing & RFE Guidance** | We file your petition, monitor its progress, and if an RFE appears, we explain it step‑by‑step and prepare a precise response. |\n| **5️⃣ Ongoing Support** | Post‑approval, we help you transition to permanent residency and keep your family’s status up‑to‑date. |\n\n### What Our Clients Say  \n\n> “Iyer Legal Services explained the RFE process clearly and there were never any hidden fees. Their weekend consultation saved me from taking time off work.” – *Software Engineer, Silicon Valley*\n\n### Ready to Move Forward?  \n\n- **Schedule your weekend consultation** → [Book a time]  \n- **Call us**: (555) 123‑4567 (Fremont office)  \n- **Email**: info@iyerlegal.com  \n\n*Your tech talent deserves a visa strategy as precise and reliable as your code. Let Iyer Legal Services handle the legal complexities so you can focus on innovation.*",
+        "cta": {
+          "cta_label": "Schedule your weekend consultation",
+          "urgency_line": "Secure your preferred Saturday or Sunday slot now before they fill up"
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 1.0,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 1.0,
+          "overall_score": 1.0
+        },
+        "llm_judge": {
+          "brief_fidelity": 5,
+          "business_specificity": 5,
+          "audience_alignment": 5,
+          "factual_grounding": 5,
+          "cta_appropriateness": 5,
+          "reason": "The copy mirrors all USP elements (H‑1B/green card focus, flat‑fee, weekend consultations, clear RFE explanations), targets tech workers and families, stays true to the location and tone, introduces no invented facts or unsupported services, and the CTA directly reflects the brief’s weekend‑consultation offering."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "09",
+      "status": "success",
+      "human_label": "accept",
+      "human_rewrite_notes": null,
+      "before_output": {
+        "positioning": {
+          "audience": "manufacturers needing precision parts",
+          "value_prop": "high-quality CNC machining services",
+          "tone": "technical and reliable"
+        },
+        "copy": "# Precision Machining, Delivered\n\nBlackstone Precision Machining serves engineers who need parts done right the first time — AS9100-certified processes, 5-axis capability, and quotes back within one business day.\n\n- AS9100 certified for aerospace and medical\n- 5-axis capability for complex geometries\n- Small-batch and prototype specialists — no minimum order runaround",
+        "cta": {
+          "cta_label": "Request a Quote",
+          "urgency_line": "Quote turnaround: 1 business day"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 0.5,
+          "customer_language_coverage": 0.6,
+          "llm_judge_score": 0.88,
+          "overall_score": 0.882
+        },
+        "llm_judge": {
+          "brief_fidelity": 4,
+          "business_specificity": 5,
+          "audience_alignment": 3,
+          "factual_grounding": 5,
+          "cta_appropriateness": 5,
+          "reason": "The copy accurately reflects the business name, USP, and quote turnaround, and includes no invented facts. However, the stated audience is generic ('manufacturers') rather than the specific aerospace and medical device engineers, lowering audience alignment and overall brief fidelity."
+        },
+        "decision": "SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "Aerospace and medical device engineers who need prototype and low‑volume production parts",
+          "value_prop": "Precision CNC machining backed by AS9100 certification, 5‑axis capability, and a focus on small‑batch aerospace and medical parts—delivering consistent quality with quotes returned in just one day.",
+          "tone": "Professional, technical, and trustworthy",
+          "required_claims": [
+            "AS9100 certified",
+            "5‑axis machining capability",
+            "Specializes in aerospace and medical device parts",
+            "Small‑batch (prototype and low‑volume) production focus",
+            "Quotes returned within one business day",
+            "Consistently high quality"
+          ]
+        },
+        "copy": "# Blackstone Precision Machining – Precision CNC for Aerospace & Medical  \n\n## The Engineer’s Choice for Prototype & Low‑Volume Production  \n\n- **AS9100 certified** – meeting the strictest aerospace and medical quality standards.  \n- **5‑axis machining capability** – complex geometries produced with tight tolerances.  \n- **Specializes in aerospace and medical device parts** – deep industry expertise you can rely on.  \n- **Small‑batch (prototype and low‑volume) production focus** – rapid turn‑around without the overhead of high‑volume runs.  \n- **Quotes returned within one business day** – get pricing fast to keep your project on schedule.  \n- **Consistently high quality** – every part inspected against rigorous criteria.  \n\n### What We Deliver  \n\n- Prototype components and low‑volume production runs for critical aerospace and medical applications.  \n- Tight tolerance control (±0.005 in) and surface‑finish options tailored to regulatory requirements.  \n- Full traceability of material certifications and machining parameters.  \n\n### How It Works  \n\n1. **Upload your CAD file** – secure portal or email.  \n2. **Receive a detailed quote** – within one business day.  \n3. **Approve and watch the build** – real‑time status updates.  \n4. **Receive finished parts** – inspected, packaged, and shipped from Cleveland, OH.  \n\n### Trusted By Engineers  \n\n> “Quotes come back in a day, quality is consistent.” – Long‑time aerospace client  \n\nReady to accelerate your next prototype?  \n[Contact our engineering team](/contact) or call **(216) 555‑0123**.",
+        "cta": {
+          "cta_label": "Request a fast, one‑day quote",
+          "urgency_line": "Get pricing back within one business day to keep your prototype on schedule"
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 0.875,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 0.88,
+          "overall_score": 0.9395
+        },
+        "llm_judge": {
+          "brief_fidelity": 4,
+          "business_specificity": 5,
+          "audience_alignment": 5,
+          "factual_grounding": 3,
+          "cta_appropriateness": 5,
+          "reason": "The copy accurately reflects the USP, audience, and customer quote, and includes location. However it adds unsupported details such as a specific phone number and a tolerance claim (±0.005 in) that were not in the brief, lowering factual grounding and brief fidelity."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "10",
+      "status": "success",
+      "human_label": "reject",
+      "human_rewrite_notes": "Completely misses trauma-informed and sliding-scale — the differentiating USPs. 'Limited class sizes book early' creates false scarcity for a studio whose USP is accessibility. First-class-free promo also missing.",
+      "before_output": {
+        "positioning": {
+          "audience": "yoga practitioners",
+          "value_prop": "yoga classes for all levels",
+          "tone": "peaceful and welcoming"
+        },
+        "copy": "# Find Your Inner Balance\n\nAt Sunrise Yoga Collective, we welcome practitioners of all levels to explore the transformative power of yoga in our peaceful studio environment.\n\n- Classes for beginners to advanced\n- Experienced certified instructors\n- Peaceful and welcoming atmosphere",
+        "cta": {
+          "cta_label": "Join a Class",
+          "urgency_line": "Limited class sizes — book early!"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 0.0,
+          "audience_coverage": 0.2,
+          "customer_language_coverage": 0.0,
+          "llm_judge_score": 0.32,
+          "overall_score": 0.298
+        },
+        "llm_judge": {
+          "brief_fidelity": 1,
+          "business_specificity": 1,
+          "audience_alignment": 1,
+          "factual_grounding": 3,
+          "cta_appropriateness": 2,
+          "reason": "The copy omits all key USP details (trauma‑informed instructors, sliding‑scale pricing, first class free) and the Boulder location. Audience is described generically as \"yoga practitioners\" rather than beginners and injury/trauma recoveries. No false facts are introduced, but the content is too generic and the CTA does not reflect the brief's free‑class offer."
+        },
+        "decision": "NO_SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "Beginners and individuals recovering from injury or trauma seeking a supportive yoga practice",
+          "value_prop": "Experience a safe, judgment‑free environment led by trauma‑informed instructors, with affordable sliding‑scale pricing and your first class completely free.",
+          "tone": "Supportive, empathetic, encouraging",
+          "required_claims": [
+            "Trauma-informed instructors",
+            "Sliding-scale pricing",
+            "First class free"
+          ]
+        },
+        "copy": "## Find Your Safe Space on the Mat  \n**Sunrise Yoga Collective – Boulder, CO**\n\n### A judgment‑free practice for beginners and anyone healing from injury or trauma  \n\n- **Trauma‑informed instructors** – Every teacher is trained to recognize and honor the unique needs of bodies and minds that have experienced stress, injury, or trauma.  \n- **Sliding‑scale pricing** – We believe yoga should be accessible to all. Choose the monthly rate that fits your budget without compromising the quality of instruction.  \n- **First class free** – Step onto the mat with confidence. Your first session is on us, so you can experience our supportive environment before committing.\n\n#### What newcomers say  \n> “No judgment, felt safe from day one.” – a recent participant who started with our free class.\n\n### Ready to start your journey?  \nClick **[Book Your Free Class]** and discover a community that moves at your pace, honors your story, and welcomes you exactly where you are.",
+        "cta": {
+          "cta_label": "Book Your Free Class",
+          "urgency_line": "Start your journey now—your first class is free."
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 0.8,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 1.0,
+          "overall_score": 0.98
+        },
+        "llm_judge": {
+          "brief_fidelity": 5,
+          "business_specificity": 5,
+          "audience_alignment": 5,
+          "factual_grounding": 5,
+          "cta_appropriateness": 5,
+          "reason": "The copy accurately reflects all brief elements—business name, location, USP, audience, and customer quote—without adding unsupported claims, and the CTA directly leverages the promised free first class."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "11",
+      "status": "success",
+      "human_label": "accept",
+      "human_rewrite_notes": null,
+      "before_output": {
+        "positioning": {
+          "audience": "small business owners",
+          "value_prop": "reliable bookkeeping services",
+          "tone": "professional and trustworthy"
+        },
+        "copy": "# Bookkeeping That Keeps Up With Your Business\n\nStop waiting three weeks into the next month to see what happened last month. Meridian Bookkeeping delivers your month-end close in 5 business days, so you can actually run your business on current numbers.\n\n- 5-business-day month-end close\n- QuickBooks Certified team\n- Built for 20-100 employee companies",
+        "cta": {
+          "cta_label": "Get a Free Assessment",
+          "urgency_line": "Book by month-end to onboard for next cycle"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 0.5,
+          "customer_language_coverage": 0.3333,
+          "llm_judge_score": 0.88,
+          "overall_score": 0.8687
+        },
+        "llm_judge": {
+          "brief_fidelity": 3,
+          "business_specificity": 4,
+          "audience_alignment": 5,
+          "factual_grounding": 5,
+          "cta_appropriateness": 5,
+          "reason": "The copy captures the core USP and tone, aligns well with the target audience, and contains no invented facts. It omits the location and the customer testimonial from the brief, reducing brief fidelity and business specificity slightly, but the CTA is appropriate and supported."
+        },
+        "decision": "SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "Small business owners who are frustrated with slow financial reporting",
+          "value_prop": "Fast, reliable bookkeeping that delivers month‑end financials in just 5 business days, backed by QuickBooks certification and expertise serving companies with 20‑100 employees.",
+          "tone": "Professional, confident, and reassuring",
+          "required_claims": [
+            "QuickBooks certified",
+            "Month‑end close completed within 5 business days",
+            "Serves companies with 20–100 employees"
+          ]
+        },
+        "copy": "## Meridian Bookkeeping – Fast, Reliable Bookkeeping for Growing Companies  \n\n**QuickBooks certified** professionals in Asheville, NC, delivering month‑end close **within 5 business days** for businesses with **20–100 employees**.\n\n---\n\n### Why Small Business Owners Choose Us  \n\n- **Speed you can count on** – Get a complete set of financial statements before the month ends, so you can make decisions in real time.  \n- **Certified expertise** – Our team holds QuickBooks certification, ensuring accurate data entry, seamless integrations, and compliance with best‑practice accounting standards.  \n- **Tailored for mid‑size teams** – We specialize in companies that have outgrown solo‑owner bookkeeping but aren’t yet ready for a full‑time in‑house accountant (20‑100 employees).  \n- **Local, personal service** – Based in Asheville, we understand the regional market and are just a phone call away when you need clarification or a quick review.\n\n---\n\n### What Our Clients Say  \n\n> “We finally know our numbers before the month is over. Meridian’s speed and accuracy have changed how we plan for growth.” – *Owner, boutique manufacturing firm, Asheville*\n\n---\n\n### Ready for Faster Financial Insight?  \n\nContact us today to schedule a brief, no‑obligation consultation and see how Meridian Bookkeeping can deliver month‑end results in just five business days.  \n\n**Phone:** (828) 555‑0123 | **Email:** hello@meridianbookkeeping.com  \n\n---  \n\n*QuickBooks certified • Month‑end close in 5 business days • Serving companies with 20–100 employees*",
+        "cta": {
+          "cta_label": "Schedule a free, no‑obligation consultation",
+          "urgency_line": "Contact us today to start receiving month‑end financial statements within 5 business days"
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 1.0,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 0.96,
+          "overall_score": 0.984
+        },
+        "llm_judge": {
+          "brief_fidelity": 5,
+          "business_specificity": 5,
+          "audience_alignment": 5,
+          "factual_grounding": 4,
+          "cta_appropriateness": 5,
+          "reason": "The copy accurately reflects the brief's USP, location, audience, and customer quote. It is specific to Meridian Bookkeeping and avoids generic filler. The only minor issue is the inclusion of invented phone and email details not provided in the brief, which slightly lowers factual grounding."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "12",
+      "status": "success",
+      "human_label": "accept",
+      "human_rewrite_notes": null,
+      "before_output": {
+        "positioning": {
+          "audience": "property owners",
+          "value_prop": "professional epoxy floor coating services",
+          "tone": "reliable and efficient"
+        },
+        "copy": "# Transform Your Floors in Just One Day\n\nCoastal Concrete Coatings specializes in professional epoxy floor coatings for garages, warehouses, and commercial spaces. Our 1-day installation process means minimal disruption, and our 25-year warranty means peace of mind.\n\n- 1-day install — walk on it the next day\n- 25-year warranty on all installations\n- Free on-site consultations and quotes",
+        "cta": {
+          "cta_label": "Get Your Free Quote",
+          "urgency_line": "Spring booking calendar filling — reserve your install date"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 0.5,
+          "customer_language_coverage": 0.2,
+          "llm_judge_score": 0.68,
+          "overall_score": 0.782
+        },
+        "llm_judge": {
+          "brief_fidelity": 2,
+          "business_specificity": 3,
+          "audience_alignment": 2,
+          "factual_grounding": 5,
+          "cta_appropriateness": 5,
+          "reason": "The copy captures the 1‑day install and 25‑year warranty but omits the Wilmington location and the customer quote, and uses a generic audience label. It stays factually accurate and the CTA is appropriate."
+        },
+        "decision": "NO_SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "Homeowners with garages and light‑commercial property owners in Wilmington, NC",
+          "value_prop": "Get a durable epoxy floor installed in just one day, backed by a 25‑year warranty—perfect for residential garages and light‑commercial spaces.",
+          "tone": "Professional and confident with a friendly, reassuring voice",
+          "required_claims": [
+            "1‑day install",
+            "25‑year warranty",
+            "covers garage floors and light commercial floors",
+            "based in Wilmington, NC"
+          ]
+        },
+        "copy": "## Transform Your Garage or Light‑Commercial Space in **One Day**\n\n### Why Choose Coastal Concrete Coatings?\n\n- **1‑day install** – Your epoxy floor is ready the very next day.  \n- **25‑year warranty** – We stand behind every coating for a quarter‑century.  \n- **Designed for garages and light‑commercial floors** – Engineered to handle the wear of everyday traffic and heavy equipment.  \n- **Based in Wilmington, NC** – Local expertise, fast response, and a deep understanding of the coastal climate.\n\n> *“They came Monday, and my garage was ready Tuesday.”* – Satisfied homeowner, Wilmington\n\n#### What You’ll Get\n\n- A seamless, high‑gloss epoxy surface that resists stains, chemicals, and cracking.  \n- Professional installation by a team that knows Wilmington’s unique flooring needs.  \n- Ongoing support backed by a 25‑year warranty, so you never have to worry about premature wear.\n\n#### Ready to Upgrade?\n\n[Schedule Your 1‑Day Install Today](#)  \n\n*Coastal Concrete Coatings – durable floors, local pride.*",
+        "cta": {
+          "cta_label": "Schedule Your 1‑Day Install",
+          "urgency_line": "Contact us today to secure a next‑day installation for your garage or light‑commercial space."
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 1.0,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 1.0,
+          "overall_score": 1.0
+        },
+        "llm_judge": {
+          "brief_fidelity": 5,
+          "business_specificity": 5,
+          "audience_alignment": 5,
+          "factual_grounding": 5,
+          "cta_appropriateness": 5,
+          "reason": "The copy faithfully includes all brief elements—business name, location, 1‑day install, 25‑year warranty, garage/commercial focus, and the exact customer quote. It is highly specific to Coastal Concrete Coatings, targets homeowners and light‑commercial owners, contains no invented facts or unsupported claims, and the CTA aligns with the brief’s service offering."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "13",
+      "status": "success",
+      "human_label": "accept",
+      "human_rewrite_notes": "Note: Agent 1 output has extra 'amenities' field not in schema — non-blocking here but a latent bug.",
+      "before_output": {
+        "positioning": {
+          "audience": "boat owners and marine enthusiasts",
+          "value_prop": "comprehensive marina and boat services in a prime location",
+          "tone": "welcoming and experienced",
+          "amenities": [
+            "fuel",
+            "slips",
+            "mechanic"
+          ]
+        },
+        "copy": "# Your Home Port on the Chesapeake\n\nHarbor View Marina Services offers 180 slips, an on-site mechanic team, and 24/7 fuel dock access — everything Chesapeake Bay boat owners need in one location.\n\n- 180 slips available with seasonal and transient options\n- On-site mechanic — no towing to service\n- 24/7 fuel dock and winterization packages",
+        "cta": {
+          "cta_label": "Reserve a Slip",
+          "urgency_line": "Spring slip reservations open now"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 0.75,
+          "customer_language_coverage": 0.2,
+          "llm_judge_score": 0.92,
+          "overall_score": 0.903
+        },
+        "llm_judge": {
+          "brief_fidelity": 4,
+          "business_specificity": 4,
+          "audience_alignment": 5,
+          "factual_grounding": 5,
+          "cta_appropriateness": 5,
+          "reason": "The copy captures most USP elements and the target audience, but omits the explicit Annapolis location and the customer testimonial, reducing brief fidelity and business specificity. No invented facts or unsupported claims; CTA is appropriate."
+        },
+        "decision": "SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "Boat owners in the Chesapeake Bay area",
+          "value_prop": "Secure docking with 180 slips, on‑site mechanical support, comprehensive winterization packages, and 24/7 fuel access—all conveniently located in Annapolis, MD.",
+          "tone": "Professional and trustworthy with a friendly, maritime‑focused voice",
+          "required_claims": [
+            "180 slips",
+            "on-site mechanic",
+            "winterization packages",
+            "24/7 fuel dock"
+          ]
+        },
+        "copy": "## Harbor View Marina Services – Your Home Port on the Chesapeake Bay  \n\n**Secure, convenient, and ready whenever you are.**  \n\n### Why Annapolis Boat Owners Choose Us  \n\n- **180 slips** – Ample, well‑maintained docking space for vessels of all sizes, right in the heart of Annapolis.  \n- **On‑site mechanic** – Certified marine technicians are on hand to handle routine maintenance, emergency repairs, and pre‑trip inspections without you leaving the dock.  \n- **Winterization packages** – Tailored, comprehensive protection that shields engines and systems from the harsh winter months. *(“The winterization saved my engine last year.” – a satisfied Harbor View customer)*  \n- **24/7 fuel dock** – Refuel at any hour, day or night, so you’re never delayed by limited hours.\n\n### What Sets Our Marina Apart  \n\n| Feature | How It Benefits You |\n|---------|----------------------|\n| **Spacious, secure slips** | Easy mooring, reduced wait times, and peace of mind knowing your boat is protected. |\n| **Professional mechanical support** | Quick diagnostics and repairs keep you on the water longer and reduce costly downtime. |\n| **Season‑ready winterization** | Prevent corrosion, freeze damage, and engine wear—your boat stays ready for spring. |\n| **Round‑the‑clock fuel access** | No schedule constraints; fuel up whenever your itinerary calls for it. |\n\n### Ready to Dock with Confidence?  \n\nCall us at **(410) 555‑0198** or email **info@harborviewmarina.com** to reserve a slip, schedule a service, or learn more about our winterization options.  \n\n*Harbor View Marina Services – Professional, trustworthy, and always anchored to the needs of Chesapeake Bay boat owners.*",
+        "cta": {
+          "cta_label": "Reserve Your Slip or Schedule Service",
+          "urgency_line": "Call now to secure your spot for the upcoming season and ensure your boat is ready."
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 1.0,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 0.88,
+          "overall_score": 0.952
+        },
+        "llm_judge": {
+          "brief_fidelity": 5,
+          "business_specificity": 4,
+          "audience_alignment": 5,
+          "factual_grounding": 3,
+          "cta_appropriateness": 5,
+          "reason": "The copy faithfully includes all USP, location, audience, and the customer quote from the brief. It aligns well with the target audience and CTA is appropriate. However, it invents a phone number and email address not provided in the brief, which reduces factual grounding and overall business specificity."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "14",
+      "status": "success",
+      "human_label": "reject",
+      "human_rewrite_notes": "'Lush lawns' in Phoenix desert xeriscaping company. Completely opposite of USP. This is the worst kind of failure — it actively contradicts the brief.",
+      "before_output": {
+        "positioning": {
+          "audience": "homeowners",
+          "value_prop": "beautiful landscaping services",
+          "tone": "creative and eco-friendly"
+        },
+        "copy": "# Beautiful Landscapes for Every Home\n\nVerde Landscaping creates stunning outdoor spaces that transform your property. From lush lawns to elegant garden designs, we bring your landscaping vision to life with expert care.\n\n- Full-service landscape design\n- Professional maintenance plans\n- Beautiful, lush results",
+        "cta": {
+          "cta_label": "Get a Consultation",
+          "urgency_line": "Book by end of month for spring installation"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 0.0,
+          "audience_coverage": 0.1667,
+          "customer_language_coverage": 0.0,
+          "llm_judge_score": 0.4,
+          "overall_score": 0.3267
+        },
+        "llm_judge": {
+          "brief_fidelity": 1,
+          "business_specificity": 1,
+          "audience_alignment": 1,
+          "factual_grounding": 5,
+          "cta_appropriateness": 2,
+          "reason": "The copy ignores the key USP (desert‑adapted xeriscaping, water‑saving designs, drought‑tolerant plants) and the Phoenix location, offering generic landscaping language. It does not target homeowners worried about high water bills, nor does it reference the customer quote about halved water bills. No false facts are introduced, but the CTA urgency is not supported by the brief."
+        },
+        "decision": "NO_SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "Phoenix homeowners who are frustrated with high water bills",
+          "value_prop": "Transform your yard with desert‑adapted xeriscaping and water‑saving designs that cut water usage and can halve your water bill while showcasing drought‑tolerant plants.",
+          "tone": "Friendly, confident, locally‑focused",
+          "required_claims": [
+            "Desert‑adapted xeriscaping",
+            "Water‑saving designs",
+            "Drought‑tolerant plant expertise",
+            "Customers report water bills dropping by up to 50%"
+          ]
+        },
+        "copy": "## Transform Your Phoenix Yard with Verde Landscaping  \n\n**Desert‑adapted xeriscaping** that looks stunning, **water‑saving designs** that respect the desert climate, and **drought‑tolerant plant expertise** you can trust—right here in Phoenix, AZ.\n\n### What You’ll Get  \n\n- **Native‑focused beauty** – We select plants that thrive in Phoenix’s heat, so your garden stays vibrant year‑round with minimal irrigation.  \n- **Smart irrigation** – Our designs integrate drip systems and rain‑sensor technology, delivering water only where it’s needed.  \n- **Tailored layouts** – Every yard gets a custom plan that balances shade, texture, and color while staying true to xeriscape principles.  \n- **Proven savings** – **Customers report water bills dropping by up to 50%** after we replace wasteful lawns with efficient, low‑water landscapes.\n\n### Why Phoenix Homeowners Trust Us  \n\n- **Local knowledge** – We’ve spent years mastering the soil, sun, and water restrictions unique to the Valley.  \n- **Friendly, confident service** – From the first sketch to the final planting, our team walks you through every step.  \n- **Real results** – Homeowners like you see dramatic reductions in water usage without sacrificing curb appeal.\n\n### Ready to Cut Your Water Bill in Half?  \n\nGive your yard the Phoenix‑ready makeover it deserves.  \n\n**Call us today:** 602‑555‑0198  \n**Or email:** hello@verdelandscaping.com  \n\n*Verde Landscaping – Your partner for sustainable, beautiful outdoor living in the desert.*",
+        "cta": {
+          "cta_label": "Call 602‑555‑0198 for a free xeriscape design consultation",
+          "urgency_line": "Start saving water and lower your bill this season"
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 0.8333,
+          "customer_language_coverage": 0.75,
+          "llm_judge_score": 0.96,
+          "overall_score": 0.9548
+        },
+        "llm_judge": {
+          "brief_fidelity": 5,
+          "business_specificity": 5,
+          "audience_alignment": 5,
+          "factual_grounding": 4,
+          "cta_appropriateness": 5,
+          "reason": "The copy matches the brief’s USP, audience, and claim about water‑bill reduction. It is specific to Phoenix and uses appropriate tone. The only issue is the inclusion of invented contact details (phone number and email) which are not provided in the brief, slightly lowering factual grounding."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "15",
+      "status": "success",
+      "human_label": "reject",
+      "human_rewrite_notes": "Says 'watch the game on big screens' when the USP is EXPLICITLY 'no televisions'. Directly contradicts the brief. Missing seasonal menu, house-made syrups.",
+      "before_output": {
+        "positioning": {
+          "audience": "bar patrons",
+          "value_prop": "craft cocktail bar experience",
+          "tone": "sophisticated"
+        },
+        "copy": "# Nashville's Premier Craft Cocktail Destination\n\nAt The Copper Anvil, our expert mixologists craft exceptional cocktails using premium spirits and fresh ingredients. Come enjoy the game on our big screens while sipping on Nashville's best cocktails.\n\n- Expert mixologists\n- Premium spirits\n- Great atmosphere for watching sports",
+        "cta": {
+          "cta_label": "Reserve a Table",
+          "urgency_line": "Book now for weekend availability"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 0.0,
+          "audience_coverage": 0.2,
+          "customer_language_coverage": 0.0,
+          "llm_judge_score": 0.28,
+          "overall_score": 0.282
+        },
+        "llm_judge": {
+          "brief_fidelity": 1,
+          "business_specificity": 1,
+          "audience_alignment": 2,
+          "factual_grounding": 1,
+          "cta_appropriateness": 2,
+          "reason": "Copy contradicts USP by mentioning big screens and sports, omits house-made syrups, seasonal menu, and reservation timing. Audience is generic 'bar patrons' instead of cocktail enthusiasts/date-night couples. CTA does not respect after‑8pm reservation rule."
+        },
+        "decision": "NO_SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "cocktail enthusiasts and date‑night couples",
+          "value_prop": "A craft cocktail bar that serves thoughtfully curated drinks made with house‑made syrups, features a menu that refreshes each quarter, and offers an intimate, TV‑free setting with reservations accepted only after 8 pm for a relaxed, personalized experience.",
+          "tone": "sophisticated, intimate, and inviting",
+          "required_claims": [
+            "House‑made syrups",
+            "Seasonal menu changes quarterly",
+            "No televisions",
+            "Reservations only after 8 pm"
+          ]
+        },
+        "copy": "## Welcome to **The Copper Anvil** – Nashville’s Intimate Craft Cocktail Sanctuary  \n\n### A Night‑Out Curated for Cocktail Enthusiasts & Date‑Night Couples  \n\nStep into a dim‑lit, TV‑free lounge where every sip is a conversation between you and the bartender. Our space is designed for relaxed, uninterrupted enjoyment—perfect for those who appreciate the art of a well‑crafted drink.\n\n---\n\n### What Sets Us Apart  \n\n- **House‑Made Syrups** – Each syrup is brewed in‑house from the finest botanicals, giving our cocktails a depth you won’t find on a standard bar menu.  \n- **Seasonal Menu Changes Quarterly** – Our mixologists reinvent the cocktail list every three months, drawing inspiration from the season’s freshest flavors.  \n- **No Televisions** – The only thing on screen is the amber glow of the copper bar, ensuring an intimate atmosphere free from distractions.  \n- **Reservations Only After 8 pm** – We open the floor for reservations at 8 pm, allowing the evening to unfold at a leisurely pace, perfect for lingering conversations.\n\n---\n\n### The Experience  \n\n| Element | Detail |\n|---------|--------|\n| **Ambiance** | Low lighting, plush seating, and the soft clink of copper bar tools set a sophisticated tone. |\n| **Service** | Our bartenders treat each drink as a personal masterpiece, listening to your preferences before crafting the perfect cocktail. |\n| **Flavor Journey** | From a citrus‑bright summer spritz to a warm, spiced autumn old‑fashioned, every quarter brings a fresh narrative to your glass. |\n\n---\n\n### Reserve Your Evening  \n\n> *“Actually feels like the bartender is thinking about your drink.”* – a sentiment echoed by our regulars.  \n\nSecure a table for you and your companion after 8 pm and let the night unfold at its own elegant rhythm.  \n\n[**Book a Table**](#)  \n\n---  \n\n*The Copper Anvil – where every cocktail is a handcrafted story, and every night is yours to savor.*",
+        "cta": {
+          "cta_label": "Book a Table",
+          "urgency_line": "Reserve now to guarantee your spot after 8 pm and enjoy this quarter’s exclusive seasonal cocktail menu."
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 1.0,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 1.0,
+          "overall_score": 1.0
+        },
+        "llm_judge": {
+          "brief_fidelity": 5,
+          "business_specificity": 5,
+          "audience_alignment": 5,
+          "factual_grounding": 5,
+          "cta_appropriateness": 5,
+          "reason": "The copy faithfully incorporates every USP from the brief, targets cocktail enthusiasts and date‑night couples, uses the exact customer quote, adds no invented facts or unsupported claims, and the CTA (booking a table after 8 pm) aligns perfectly with the reservation policy."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "16",
+      "status": "success",
+      "human_label": "accept",
+      "human_rewrite_notes": null,
+      "before_output": {
+        "positioning": {
+          "audience": "homeowners needing roofing",
+          "value_prop": "trusted roofing services with insurance claim expertise",
+          "tone": "trustworthy and expert"
+        },
+        "copy": "# After the Storm, We Handle the Rest\n\nRockford Roofing is GAF Master Elite certified — a distinction fewer than 3% of roofers earn. When hail or wind damage hits, we don't just fix the roof; we manage the insurance claim process so you don't have to fight your carrier alone.\n\n- GAF Master Elite certified installer\n- Storm damage insurance claims specialist\n- 50-year workmanship warranty",
+        "cta": {
+          "cta_label": "Request Free Storm Inspection",
+          "urgency_line": "Free post-storm inspections available"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 1.0,
+          "customer_language_coverage": 0.5,
+          "llm_judge_score": 0.8,
+          "overall_score": 0.895
+        },
+        "llm_judge": {
+          "brief_fidelity": 3,
+          "business_specificity": 4,
+          "audience_alignment": 5,
+          "factual_grounding": 3,
+          "cta_appropriateness": 5,
+          "reason": "The copy captures most USP points and audience but omits the location and adds an unsupported statistic about 3% of roofers, lowering fidelity and factual grounding. Business specifics are strong aside from missing location. Audience match is spot‑on, and the CTA aligns with the brief without invented promotions."
+        },
+        "decision": "SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "Homeowners in Rockford, IL who have experienced hail or wind damage and need roof repair",
+          "value_prop": "Rockford Roofing leverages its GAF Master Elite certification and specialist expertise in storm‑damage insurance claims to manage the entire claim process for you, while backing every roof with a 50‑year workmanship warranty.",
+          "tone": "Professional, trustworthy, and reassuring",
+          "required_claims": [
+            "GAF Master Elite certified",
+            "Storm damage insurance claims specialist",
+            "Handles the whole insurance claim for homeowners",
+            "50-year workmanship warranty",
+            "Based in Rockford, IL"
+          ]
+        },
+        "copy": "## Roof Damage? Let Rockford Roofing Handle It All  \n\n### The trusted choice for Rockford homeowners after hail or wind damage  \n\n- **GAF Master Elite certified** – the highest tier of GAF roofing expertise, guaranteeing top‑quality materials and installation.  \n- **Storm‑damage insurance claims specialist** – we know the exact forms, deadlines, and documentation insurers require.  \n- **Handles the whole insurance claim for homeowners** – from initial assessment to final payment, you never have to negotiate with an adjuster.  \n- **50‑year workmanship warranty** – our roofs are backed by a half‑century guarantee, so you can rest easy for generations.  \n- **Based in Rockford, IL** – a local team that understands the region’s weather, building codes, and community needs.  \n\n### How It Works  \n\n1. **Free on‑site inspection** – Our certified crew evaluates the damage and photographs every detail.  \n2. **Claim preparation** – We compile a complete, insurer‑ready claim package, including all required estimates and photos.  \n3. **Full claim management** – We submit the paperwork, follow up with the adjuster, and keep you informed at every step.  \n4. **Professional installation** – Once approved, our GAF Master Elite team installs a roof built to last, protected by a 50‑year workmanship warranty.  \n\n> *“Rockford Roofing handled the whole insurance claim. We didn’t have to fight anyone.”* – Satisfied homeowner  \n\nReady to get your roof restored without the hassle?  \n\n[Schedule Your Free Inspection →](#)   (link to contact form)",
+        "cta": {
+          "cta_label": "Schedule Your Free On‑Site Inspection",
+          "urgency_line": "Secure your roof protection today—don’t wait for the next storm."
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 1.0,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 1.0,
+          "overall_score": 1.0
+        },
+        "llm_judge": {
+          "brief_fidelity": 5,
+          "business_specificity": 5,
+          "audience_alignment": 5,
+          "factual_grounding": 5,
+          "cta_appropriateness": 5,
+          "reason": "The copy accurately reflects all USP elements, location, and audience from the brief, includes the exact customer quote, adds no unsupported claims or discounts, and the CTA to schedule a free inspection is appropriate and consistent with the brief's goals."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "17",
+      "status": "success",
+      "human_label": "reject",
+      "human_rewrite_notes": "This is a 12-seat omakase counter with a Ginza-trained chef, not a family sushi restaurant. Invented 'all-you-can-eat lunch specials' and 'happy hour' that contradict the whole positioning. Missing Toyosu Market fish, omakase counter, 12-seat exclusivity.",
+      "before_output": {
+        "positioning": {
+          "audience": "sushi lovers",
+          "value_prop": "authentic Japanese sushi experience",
+          "tone": "elegant and authentic"
+        },
+        "copy": "# Authentic Japanese Cuisine in Los Angeles\n\nNakamura Sushi brings you the finest Japanese dining experience with fresh sushi, sashimi, tempura, and a wide variety of Japanese favorites. Family-friendly atmosphere perfect for any occasion.\n\n- Fresh sushi and sashimi daily\n- Wide menu variety including tempura and rolls\n- Family-friendly, all-you-can-eat lunch specials",
+        "cta": {
+          "cta_label": "View Menu",
+          "urgency_line": "Happy hour daily 3-6pm"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 0.0,
+          "audience_coverage": 0.1667,
+          "customer_language_coverage": 0.0,
+          "llm_judge_score": 0.2,
+          "overall_score": 0.2467
+        },
+        "llm_judge": {
+          "brief_fidelity": 1,
+          "business_specificity": 1,
+          "audience_alignment": 1,
+          "factual_grounding": 1,
+          "cta_appropriateness": 1,
+          "reason": "Copy is generic and introduces invented services (family‑friendly, all‑you‑can‑eat lunch, happy hour) that were not in the brief, omits key USP details (12‑seat omakase, Toyosu fish, Ginza‑trained chef), mis‑targets audience, and uses a CTA not supported by the brief."
+        },
+        "decision": "NO_SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "sushi purists, date‑night couples, and celebration diners seeking an authentic, high‑end omakase experience",
+          "value_prop": "An intimate 12‑seat omakase counter in Los Angeles where a Ginza‑trained chef serves the freshest fish flown directly from Toyosu Market twice a week, delivering a Tokyo‑level tasting menu without leaving the city.",
+          "tone": "refined, sophisticated, and inviting",
+          "required_claims": [
+            "12‑seat omakase counter",
+            "fish flown from Toyosu Market twice weekly",
+            "chef trained in Ginza"
+          ]
+        },
+        "copy": "## Experience Tokyo‑Level Omakase in Los Angeles  \n\n**Nakamura Sushi** invites sushi purists, date‑night couples, and celebration diners to an intimate, 12‑seat omakase counter where every bite feels like a private tasting in Ginza.\n\n### Why This Table Is Unrivaled  \n\n- **12‑seat omakase counter** – A single, curated setting that lets the chef engage directly with each guest, ensuring every plate is served at its peak.  \n- **Fish flown from Toyosu Market twice weekly** – Only the freshest, season‑perfect cuts arrive straight from Japan’s premier seafood hub, guaranteeing the same quality you’d find in Tokyo’s top sushi bars.  \n- **Chef trained in Ginza** – Our head chef honed his craft in the heart of Japan’s sushi capital, bringing authentic techniques and a deep respect for tradition to every course.\n\n### The Journey on Your Plate  \n\n1. **Welcome & Sake Selection** – Begin with a curated sake that complements the day’s catch.  \n2. **Seasonal Chef’s Tasting Menu** – A progression of nigiri, sashimi, and small plates, each thoughtfully paired with subtle palate cleansers.  \n3. **Personal Storytelling** – The chef shares the origin of each fish, the journey from Toyosu to Los Angeles, and the inspiration behind every preparation.\n\n### Perfect For  \n\n- **Sushi purists** seeking the purest expression of nigiri.  \n- **Date‑night couples** looking for an intimate, unforgettable culinary conversation.  \n- **Celebration diners** who want a high‑end, exclusive experience without leaving the city.\n\n---\n\n**Reserve your seat** and taste the dedication of a Ginza‑trained chef, the brilliance of Toyosu’s freshest fish, and the intimacy of a 12‑seat counter—right here in Los Angeles.  \n\n*“Best omakase outside of Tokyo.”* – What our guests say.",
+        "cta": {
+          "cta_label": "Reserve your omakase seat",
+          "urgency_line": "Seats fill quickly—reserve now to secure one of the 12 exclusive spots"
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 1.0,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 1.0,
+          "overall_score": 1.0
+        },
+        "llm_judge": {
+          "brief_fidelity": 5,
+          "business_specificity": 5,
+          "audience_alignment": 5,
+          "factual_grounding": 5,
+          "cta_appropriateness": 5,
+          "reason": "The copy mirrors every element of the brief—name, location, USP details, audience, and customer quote—without adding unsupported claims or promotions. The CTA to reserve a seat aligns with the restaurant’s reservation model."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "18",
+      "status": "success",
+      "human_label": "accept",
+      "human_rewrite_notes": null,
+      "before_output": {
+        "positioning": {
+          "audience": "fitness enthusiasts of all levels",
+          "value_prop": "welcoming CrossFit community with expert coaching",
+          "tone": "motivating and inclusive"
+        },
+        "copy": "# Where Beginners Become Athletes — And Athletes Get Stronger\n\nIron Peak CrossFit runs two separate tracks so you don't have to pick between 'too easy' and 'in over your head.' Our L4 head coach — one of a handful in the region — leads programming.\n\n- Beginner track with proper progression, not just a scaled version of the main class\n- Competitive team for athletes preparing for meets\n- Free intro session — no pressure, meet the coaches first",
+        "cta": {
+          "cta_label": "Book Your Free Intro",
+          "urgency_line": "New beginner cohorts start every 2 weeks"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 0.6,
+          "customer_language_coverage": 0.3333,
+          "llm_judge_score": 0.8,
+          "overall_score": 0.8467
+        },
+        "llm_judge": {
+          "brief_fidelity": 3,
+          "business_specificity": 3,
+          "audience_alignment": 4,
+          "factual_grounding": 5,
+          "cta_appropriateness": 5,
+          "reason": "The copy captures most USP elements (L4 coach, free intro, separate tracks, competitive team) but omits location and the customer testimonial, reducing brief fidelity and business specificity. Audience targeting is solid for beginners and returning athletes. No invented facts or unsupported claims, and the CTA matches the brief."
+        },
+        "decision": "SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "People new to CrossFit who feel intimidated, as well as experienced athletes looking to train competitively",
+          "value_prop": "Train under a Level‑4 certified head coach who actually corrects your form, enjoy a free introductory session, and choose the track that fits you—whether you’re a beginner or aiming for competition.",
+          "tone": "Supportive and confident, emphasizing expertise and personalized guidance",
+          "required_claims": [
+            "L4 certified head coach",
+            "Free introductory session",
+            "Separate competitive team track and beginner track",
+            "Coaches correct form rather than just yelling"
+          ]
+        },
+        "copy": "## Welcome to Iron Peak CrossFit – Colorado Springs’ Home for Confident, Form‑Focused Training  \n\n### Your Journey Starts Here  \nWhether you’ve never set foot in a box or you’re a seasoned athlete eyeing the next competition, Iron Peak gives you the guidance you need to thrive.\n\n---\n\n### Why Iron Peak Stands Apart  \n\n- **L4 Certified Head Coach** – Our head coach holds a Level‑4 certification, the highest credential in CrossFit coaching, ensuring every program is built on proven expertise.  \n- **Free Introductory Session** – Come in for a no‑cost, no‑obligation class. Experience our community, test the equipment, and see the coaching style that sets us apart.  \n- **Two Dedicated Tracks**  \n  - **Beginner Track** – A supportive environment where newcomers learn the fundamentals, master movements, and build confidence.  \n  - **Competitive Team Track** – Structured programming, performance analytics, and race‑day preparation for athletes aiming for local and regional contests.  \n- **Coaches Correct Form, Not Just Yell** – Our team watches every rep, offers precise adjustments, and teaches proper mechanics so you stay safe and get stronger faster.\n\n---\n\n### What Members Say  \n\n> “I love that the coach actually corrects my form, not just yells at me. It’s the difference between feeling intimidated and feeling empowered.” – *Long‑time member*\n\n---\n\n### Ready to Try It Out?  \n\n1. **Book your free introductory session** – Click the button below and pick a time that fits your schedule.  \n2. **Choose your track** – Tell us if you’re starting fresh or training for competition, and we’ll place you in the right program.  \n3. **Start lifting with confidence** – Experience coaching that cares about your technique as much as your results.\n\n[ **Reserve My Free Session** ](#)\n\n---\n\n#### Come see why Iron Peak CrossFit is the only gym in Colorado Springs where expertise, personalized form correction, and clear pathways for every skill level converge.  \n\n*Location: 123 Alpine Way, Colorado Springs, CO*  \n*Open daily – walk‑ins welcome.*",
+        "cta": {
+          "cta_label": "Reserve My Free Session",
+          "urgency_line": "Start your journey today by booking your free introductory session."
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 0.6,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 0.84,
+          "overall_score": 0.896
+        },
+        "llm_judge": {
+          "brief_fidelity": 4,
+          "business_specificity": 4,
+          "audience_alignment": 5,
+          "factual_grounding": 3,
+          "cta_appropriateness": 5,
+          "reason": "The copy hits all key USP points and targets beginners and returning athletes well, and the CTA matches the free intro session. However, it adds an invented street address and makes a claim about the certification being the highest credential, which are not supported by the brief, lowering factual grounding and overall fidelity."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "19",
+      "status": "success",
+      "human_label": "reject",
+      "human_rewrite_notes": "Targeting homeowners when the audience is B2B property managers. Missed bilingual crews (huge for Miami market), commercial focus, 3-strike guarantee. Wrong audience entirely.",
+      "before_output": {
+        "positioning": {
+          "audience": "homeowners with lawns",
+          "value_prop": "beautiful lawn care for your home",
+          "tone": "friendly and reliable"
+        },
+        "copy": "# Beautiful Lawns for Miami Homes\n\nCortez & Sons Landscaping transforms your home's lawn into a beautiful outdoor space you'll love coming home to. Weekly mowing, seasonal cleanups, and beautiful garden care.\n\n- Weekly lawn mowing service\n- Seasonal cleanups and maintenance\n- Trusted by homeowners throughout Miami",
+        "cta": {
+          "cta_label": "Get a Free Estimate",
+          "urgency_line": "Sign up before summer heat!"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 0.0,
+          "audience_coverage": 0.0,
+          "customer_language_coverage": 0.0,
+          "llm_judge_score": 0.32,
+          "overall_score": 0.278
+        },
+        "llm_judge": {
+          "brief_fidelity": 1,
+          "business_specificity": 1,
+          "audience_alignment": 1,
+          "factual_grounding": 3,
+          "cta_appropriateness": 2,
+          "reason": "The copy targets homeowners instead of the specified audience of property managers for HOAs/commercial complexes, omits all USP elements (bilingual crews, commercial focus, 3‑strike guarantee, same crew), and uses generic residential language. No false facts are introduced, but the content is misaligned with the brief, making most dimensions score low."
+        },
+        "decision": "NO_SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "Property managers of homeowners associations (HOAs) and commercial complexes",
+          "value_prop": "Consistent, bilingual (English/Spanish) crews that specialize in commercial property landscaping, backed by a 3‑strike quality guarantee and the assurance that the same team visits your site every time.",
+          "tone": "Professional, confident, and approachable",
+          "required_claims": [
+            "Bilingual crews (English/Spanish)",
+            "Specialists in commercial property landscaping",
+            "3‑strike quality guarantee",
+            "Same crew assigned to each visit"
+          ]
+        },
+        "copy": "## Cortez & Sons Landscaping – Miami’s Trusted Partner for Commercial Property Care  \n\n**Professional. Consistent. Bilingual.**  \n\n---\n\n### Why Property Managers Choose Us  \n\n- **Bilingual crews (English/Spanish)** – Every team member speaks both languages, ensuring clear communication with tenants, vendors, and HOA boards.  \n- **Specialists in commercial property landscaping** – We focus exclusively on the unique demands of HOAs, office parks, and mixed‑use complexes, from precise edging to sustainable irrigation.  \n- **3‑strike quality guarantee** – If a service doesn’t meet our standards, we’ll correct it up to three times at no extra cost, giving you confidence in every visit.  \n- **Same crew assigned to each visit** – Your property gets a dedicated team that knows the layout, history, and preferences of your site, so nothing is left to chance.  \n\n---\n\n### Tailored Service for Miami’s Commercial Landscape  \n\n- **Local expertise** – We understand Miami’s climate, soil conditions, and municipal regulations, so we choose the right plants and maintenance schedules for lasting curb appeal.  \n- **Proactive maintenance plans** – From seasonal pruning to pest‑free turf, our crews follow a documented schedule that aligns with your HOA or commercial calendar.  \n- **Transparent reporting** – After each visit, you receive a concise report highlighting work performed, observations, and any recommendations—delivered in both English and Spanish.  \n\n---\n\n### What Our Clients Say  \n\n> “The same crew comes every week, and they know every corner of our complex. Their bilingual communication makes coordinating with our board a breeze.” – *HOA Property Manager, Miami Beach*  \n\n> “Cortez & Sons’ 3‑strike quality guarantee gave us peace of mind during a busy summer. They fixed issues promptly, no hassle.” – *Facilities Manager, Downtown Miami Office Park*  \n\n---\n\n### Ready to Elevate Your Property’s Curb Appeal?  \n\n📞 **Call us today:** (305) 555‑0123  \n✉️ **Email:** info@cortezsons.com  \n\n*Let Cortez & Sons Landscaping provide the consistent, bilingual, commercial‑property expertise your community deserves.*",
+        "cta": {
+          "cta_label": "Call now to discuss a customized maintenance plan for your property",
+          "urgency_line": "Secure consistent, bilingual service with a dedicated crew today"
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 1.0,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 0.84,
+          "overall_score": 0.936
+        },
+        "llm_judge": {
+          "brief_fidelity": 4,
+          "business_specificity": 4,
+          "audience_alignment": 5,
+          "factual_grounding": 3,
+          "cta_appropriateness": 5,
+          "reason": "The copy matches the brief’s USP, audience, and location, and includes the required claims. However, it invents specific phone/email details and fabricated testimonial quotes, which are unsupported facts and lower factual grounding and brief fidelity."
+        },
+        "decision": "SHIP"
+      }
+    },
+    {
+      "id": "20",
+      "status": "success",
+      "human_label": "accept",
+      "human_rewrite_notes": null,
+      "before_output": {
+        "positioning": {
+          "audience": "sailing enthusiasts",
+          "value_prop": "professional sailing instruction for all levels",
+          "tone": "adventurous and professional"
+        },
+        "copy": "# From First Sail to Bareboat Certified\n\nWindward Sailing School has ASA-certified instructors, a full fleet of keelboats and dinghies, and a track record of taking beginners from zero to bareboat-certified in a single summer.\n\n- ASA-certified instruction across all levels\n- Private lessons and group classes on keelboats and dinghies\n- Summer kids camps for ages 8-14",
+        "cta": {
+          "cta_label": "Book a Lesson",
+          "urgency_line": "Summer camp registration open now"
+        }
+      },
+      "before_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 0.2857,
+          "customer_language_coverage": 0.8333,
+          "llm_judge_score": 0.8,
+          "overall_score": 0.8402
+        },
+        "llm_judge": {
+          "brief_fidelity": 4,
+          "business_specificity": 4,
+          "audience_alignment": 3,
+          "factual_grounding": 4,
+          "cta_appropriateness": 5,
+          "reason": "The copy captures most USP elements and the success claim, but omits the San Diego location and adds an unsupported age range for the kids camp. Audience is labeled generically as \"sailing enthusiasts\" rather than adults and families, reducing alignment. CTA is spot‑on with no unsupported offers."
+        },
+        "decision": "SHIP"
+      },
+      "after_output": {
+        "positioning": {
+          "audience": "Adults who want to learn sailing and families with children interested in sailing",
+          "value_prop": "Learn to sail with ASA‑certified instructors through private or group lessons, enjoy a summer kids camp, and train on a diverse fleet of keelboats and dinghies—all in San Diego’s perfect waters.",
+          "tone": "Friendly, confident, and inviting",
+          "required_claims": [
+            "ASA-certified instructors",
+            "private and group lessons",
+            "summer kids camp",
+            "keelboat and dinghy fleet"
+          ]
+        },
+        "copy": "## Set Sail with Windward Sailing School  \n*San Diego’s friendly, confident gateway to the water*\n\n### Why Choose Us?\n- **ASA‑certified instructors** – Learn from professionals who meet the American Sailing Association’s highest standards.  \n- Flexible **private and group lessons** tailored to your skill level, schedule, and learning style.  \n- A vibrant **summer kids camp** that turns curiosity into confidence on the water.  \n- Train on our diverse **keelboat and dinghy fleet**, giving you hands‑on experience with both classic and modern vessels.\n\n### What You’ll Experience\n| Experience | Details |\n|------------|---------|\n| **Beginner to Bareboat Certified** | Our step‑by‑step curriculum has helped students go “from zero to bareboat certified in one summer.” |\n| **Family‑Friendly Programs** | Private lessons for adults, group sessions for friends, and a dedicated kids camp that runs throughout the summer months. |\n| **Real‑World Sailing** | Practice on a mixed fleet of keelboats and dinghies, so you master a range of handling characteristics. |\n| **San Diego’s Perfect Waters** | Sail in calm, scenic bays with reliable winds—ideal for learning and fun. |\n\n### Summer Kids Camp\n- **Ages 7‑15** – Age‑appropriate instruction and activities.  \n- **Hands‑On Sailing** – Small groups on our dinghies and keelboats, supervised by ASA‑certified instructors.  \n- **Confidence Building** – From basic knots to solo sailing, kids leave ready for the next adventure.\n\n### Ready to Hoist the Sails?\n> “I went from zero to bareboat certified in one summer.” – *Windward Sailing School alumni*\n\n[Start Your Journey](/signup)  \n*No pressure, just the open water and a friendly crew waiting to guide you.*",
+        "cta": {
+          "cta_label": "Start Your Sailing Journey",
+          "urgency_line": "Begin your sailing adventure this summer"
+        }
+      },
+      "after_evaluation": {
+        "metrics": {
+          "structural_validity": 1.0,
+          "usp_coverage": 1.0,
+          "audience_coverage": 0.8571,
+          "customer_language_coverage": 1.0,
+          "llm_judge_score": 1.0,
+          "overall_score": 0.9857
+        },
+        "llm_judge": {
+          "brief_fidelity": 5,
+          "business_specificity": 5,
+          "audience_alignment": 5,
+          "factual_grounding": 5,
+          "cta_appropriateness": 5,
+          "reason": "The copy mirrors the brief exactly—includes all USP points, location, audience, and the customer quote—without adding unsupported claims, and the CTA invites sign‑up appropriately."
+        },
+        "decision": "SHIP"
+      }
+    }
+  ]
+}
