@@ -1,0 +1,7 @@
+@"
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+"@ | Set-Content -Path .gitignore -Encoding ascii

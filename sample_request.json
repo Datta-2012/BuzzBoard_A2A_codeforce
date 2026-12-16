@@ -1,0 +1,162 @@
+[
+  {
+    "business_name": "Northgate Auto Body",
+    "industry": "Auto collision repair",
+    "location": "Sacramento, CA",
+    "usp": "Family-owned, works with all major insurance carriers, 48-hour estimates",
+    "audience": "vehicle owners after accidents",
+    "existing_customers_say": "no runaround, fast estimates"
+  },
+  {
+    "business_name": "Cedar & Sage Bakery",
+    "industry": "Artisanal bakery",
+    "location": "Portland, OR",
+    "usp": "Naturally leavened sourdough, wood-fired oven, weekend-only pickup",
+    "audience": "food-conscious locals",
+    "existing_customers_say": "best crust in Portland, worth the drive"
+  },
+  {
+    "business_name": "Dr. Reyes Family Dental",
+    "industry": "Family dental practice",
+    "location": "Round Rock, TX",
+    "usp": "Same-day emergency slots, bilingual (English/Spanish), 30 years in practice",
+    "audience": "families with kids and Spanish-speaking households",
+    "existing_customers_say": "Dr. Reyes explains everything, gentle with kids"
+  },
+  {
+    "business_name": "Ridgeline HVAC",
+    "industry": "HVAC repair and installation",
+    "location": "Denver, CO",
+    "usp": "24/7 emergency, licensed since 1998, financing available",
+    "audience": "homeowners with HVAC issues",
+    "existing_customers_say": "showed up in 2 hours in a snowstorm"
+  },
+  {
+    "business_name": "Bloom & Vine Florist",
+    "industry": "Local florist and event flowers",
+    "location": "Charleston, SC",
+    "usp": "Locally grown, event & wedding specialists, same-day delivery within 15 miles",
+    "audience": "event planners, brides, gift senders",
+    "existing_customers_say": "our wedding flowers were exactly what we described"
+  },
+  {
+    "business_name": "Tack & Trail Equestrian",
+    "industry": "Horse tack and riding supplies",
+    "location": "Ocala, FL",
+    "usp": "Custom saddle fitting, on-site tack repair, only certified fitter in the county",
+    "audience": "competitive riders and trainers",
+    "existing_customers_say": "the fitting made my horse comfortable again"
+  },
+  {
+    "business_name": "Coastal Kitchens & Baths",
+    "industry": "Home remodeling",
+    "location": "Newport, RI",
+    "usp": "Design-build (no subcontracted design), showroom appointments, 6-week average kitchen timeline",
+    "audience": "homeowners planning remodels $30k-$150k",
+    "existing_customers_say": "actually finished when they said they would"
+  },
+  {
+    "business_name": "Iyer Legal Services",
+    "industry": "Immigration law",
+    "location": "Fremont, CA",
+    "usp": "H-1B and green card specialization, flat-fee pricing, weekend consultations",
+    "audience": "tech workers on visas and their families",
+    "existing_customers_say": "explained the RFE process clearly, no hidden fees"
+  },
+  {
+    "business_name": "Blackstone Precision Machining",
+    "industry": "CNC machining shop",
+    "location": "Cleveland, OH",
+    "usp": "AS9100 certified, aerospace & medical parts, 5-axis capability, small-batch specialization",
+    "audience": "aerospace and medical device engineers sourcing prototype and low-volume production",
+    "existing_customers_say": "quotes come back in a day, quality is consistent"
+  },
+  {
+    "business_name": "Sunrise Yoga Collective",
+    "industry": "Yoga studio",
+    "location": "Boulder, CO",
+    "usp": "Trauma-informed instructors, sliding-scale pricing, first class free",
+    "audience": "beginners and folks recovering from injury/trauma",
+    "existing_customers_say": "no judgment, felt safe from day one"
+  },
+  {
+    "business_name": "Meridian Bookkeeping",
+    "industry": "Small business bookkeeping",
+    "location": "Asheville, NC",
+    "usp": "QuickBooks certified, month-end close in 5 business days, works with 20-100 employee companies",
+    "audience": "small business owners frustrated with slow financials",
+    "existing_customers_say": "we finally know our numbers before the month is over"
+  },
+  {
+    "business_name": "Coastal Concrete Coatings",
+    "industry": "Epoxy floor coatings",
+    "location": "Wilmington, NC",
+    "usp": "1-day install, 25-year warranty, garage and commercial floors",
+    "audience": "homeowners with garages and light commercial",
+    "existing_customers_say": "came Monday, garage ready Tuesday"
+  },
+  {
+    "business_name": "Harbor View Marina Services",
+    "industry": "Marina and boat services",
+    "location": "Annapolis, MD",
+    "usp": "180 slips, on-site mechanic, winterization packages, 24/7 fuel dock",
+    "audience": "boat owners in the Chesapeake Bay area",
+    "existing_customers_say": "the winterization saved my engine last year"
+  },
+  {
+    "business_name": "Verde Landscaping",
+    "industry": "Residential landscaping",
+    "location": "Phoenix, AZ",
+    "usp": "Desert-adapted xeriscaping, water-saving designs, drought-tolerant plant expertise",
+    "audience": "Phoenix homeowners tired of high water bills",
+    "existing_customers_say": "water bill dropped in half"
+  },
+  {
+    "business_name": "The Copper Anvil",
+    "industry": "Craft cocktail bar",
+    "location": "Nashville, TN",
+    "usp": "House-made syrups, seasonal menu changes quarterly, no televisions, reservations only after 8pm",
+    "audience": "cocktail enthusiasts, date-night couples",
+    "existing_customers_say": "actually feels like the bartender is thinking about your drink"
+  },
+  {
+    "business_name": "Rockford Roofing",
+    "industry": "Residential roofing",
+    "location": "Rockford, IL",
+    "usp": "GAF Master Elite certified, storm damage insurance claims specialist, 50-year workmanship warranty",
+    "audience": "homeowners after hail/wind damage",
+    "existing_customers_say": "handled the whole insurance claim, we didn't have to fight anyone"
+  },
+  {
+    "business_name": "Nakamura Sushi",
+    "industry": "Japanese restaurant / omakase",
+    "location": "Los Angeles, CA",
+    "usp": "12-seat omakase counter, fish flown from Toyosu Market twice weekly, chef trained in Ginza",
+    "audience": "sushi purists, date-night, celebration diners",
+    "existing_customers_say": "best omakase outside of Tokyo"
+  },
+  {
+    "business_name": "Iron Peak CrossFit",
+    "industry": "CrossFit gym",
+    "location": "Colorado Springs, CO",
+    "usp": "L4 head coach, free intro session, competitive team + beginner track separate",
+    "audience": "beginners intimidated by CrossFit + returning athletes",
+    "existing_customers_say": "coach actually corrects my form, not just yells"
+  },
+  {
+    "business_name": "Cortez & Sons Landscaping",
+    "industry": "Landscaping and lawn care",
+    "location": "Miami, FL",
+    "usp": "Bilingual crews (English/Spanish), commercial property specialists, 3-strike quality guarantee",
+    "audience": "property managers of HOAs and commercial complexes",
+    "existing_customers_say": "same crew every visit, they know our property"
+  },
+  {
+    "business_name": "Windward Sailing School",
+    "industry": "Sailing instruction",
+    "location": "San Diego, CA",
+    "usp": "ASA-certified instructors, private and group lessons, kids camp in summer, keelboat + dinghy fleet",
+    "audience": "adults wanting to learn sailing and families with kids interested",
+    "existing_customers_say": "went from zero to bareboat certified in one summer"
+  }
+]
